@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-18",
  "count": 157,
  "tags": [
   "Fatigue",
@@ -182,39 +182,6 @@
    ]
   },
   {
-   "id": "W7164202142",
-   "title": "Using Behavioral Economics to Examine Community Shelter Use Intention in a Kansas Sample",
-   "authors": [
-    {
-     "name": "Madison E. Graham",
-     "ibr": false
-    },
-    {
-     "name": "Brett W. Gelino",
-     "ibr": false
-    },
-    {
-     "name": "Elaina J. Sutley",
-     "ibr": false
-    },
-    {
-     "name": "Derek D. Reed",
-     "ibr": true
-    }
-   ],
-   "venue": "Weather, Climate, and Society",
-   "year": 2026,
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "url": "https://doi.org/10.1175/wcas-d-26-0031.1",
-   "type": "article",
-   "tags": [
-    "Behavioral Economics",
-    "Demand"
-   ]
-  },
-  {
    "id": "W7197001544",
    "title": "Further adaptation of cross-commodity purchase task methodology: The impact of preference rank on demand",
    "authors": [
@@ -242,6 +209,39 @@
     "Behavioral Economics",
     "Demand",
     "Substance Use"
+   ]
+  },
+  {
+   "id": "W7164202142",
+   "title": "Using Behavioral Economics to Examine Community Shelter Use Intention in a Kansas Sample",
+   "authors": [
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Brett W. Gelino",
+     "ibr": false
+    },
+    {
+     "name": "Elaina J. Sutley",
+     "ibr": false
+    },
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    }
+   ],
+   "venue": "Weather, Climate, and Society",
+   "year": 2026,
+   "volume": "18",
+   "issue": "4",
+   "pages": "1243–1254",
+   "url": "https://doi.org/10.1175/wcas-d-26-0031.1",
+   "type": "article",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
    ]
   },
   {
