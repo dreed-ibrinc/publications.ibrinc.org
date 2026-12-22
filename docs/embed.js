@@ -2,7 +2,7 @@
  *
  * Usage, anywhere on a web page:
  *   <div id="ibr-publications"></div>
- *   <script async src="https://dreedsyr.github.io/publications.ibrinc.org/embed.js"></script>
+ *   <script async src="https://dreed-ibrinc.github.io/publications.ibrinc.org/embed.js"></script>
  *
  * Optional attributes on the div:
  *   data-tags="Fatigue,Sleep"   show only papers carrying one of these tags
@@ -12,7 +12,7 @@
  */
 (function () {
   "use strict";
-  var DEFAULT_BASE = "https://dreedsyr.github.io/publications.ibrinc.org/";
+  var DEFAULT_BASE = "https://dreed-ibrinc.github.io/publications.ibrinc.org/";
   var script = document.currentScript;
 
   var CSS = [
