@@ -7,7 +7,7 @@ Once a day, a GitHub Action asks [OpenAlex](https://openalex.org/) for every wor
 tagged to IBR (institution ID `I4210128658`), applies the edits in a Google
 Sheet, and saves the result. The web page reads that saved list.
 
-- Live page: https://dreedsyr.github.io/publications.ibrinc.org/
+- Live page: https://dreed-ibrinc.github.io/publications.ibrinc.org/
 - Everything OpenAlex returned, including what was filtered out: [`catalog/catalog.csv`](catalog/catalog.csv)
 
 ## Put the list on ibrinc.org
@@ -16,7 +16,7 @@ Paste this into an Elementor **HTML** widget on any page:
 
 ```html
 <div id="ibr-publications"></div>
-<script async src="https://dreedsyr.github.io/publications.ibrinc.org/embed.js"></script>
+<script async src="https://dreed-ibrinc.github.io/publications.ibrinc.org/embed.js"></script>
 ```
 
 Optional settings go on the `div`:
@@ -27,7 +27,7 @@ Optional settings go on the `div`:
 | `data-limit="10"` | Show only the newest 10 |
 | `data-layout="sidebar"` | Put the topic filter in a right-hand box instead of a row of buttons |
 
-If WP Rocket's "Delay JavaScript execution" is on, add `dreedsyr.github.io` to
+If WP Rocket's "Delay JavaScript execution" is on, add `dreed-ibrinc.github.io` to
 its exclusion list so the list loads without waiting for a click or scroll.
 
 ## One-time setup
