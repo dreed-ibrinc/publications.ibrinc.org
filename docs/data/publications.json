@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-26",
  "count": 157,
  "tags": [
   "Fatigue",
@@ -1194,86 +1194,6 @@
    ]
   },
   {
-   "id": "W4406149855",
-   "title": "Evaluation of a Biomathematical Modeling Software Tool for the Prediction of Risk in Flight Schedules Compared Against Incidence of Fatigue Reports",
-   "authors": [
-    {
-     "name": "Jaime K. Devine",
-     "ibr": true
-    },
-    {
-     "name": "Jake Choynowski",
-     "ibr": true
-    },
-    {
-     "name": "Steven R. Hursh",
-     "ibr": true
-    }
-   ],
-   "venue": "Safety",
-   "year": 2025,
-   "volume": "11",
-   "issue": "1",
-   "pages": "4",
-   "url": "https://doi.org/10.3390/safety11010004",
-   "type": "article",
-   "tags": [
-    "Fatigue",
-    "Sleep"
-   ]
-  },
-  {
-   "id": "W4412840318",
-   "title": "Introduction to operant demand",
-   "authors": [
-    {
-     "name": "Derek D. Reed",
-     "ibr": true
-    },
-    {
-     "name": "Madison E. Graham",
-     "ibr": false
-    },
-    {
-     "name": "Samuel F. Acuff",
-     "ibr": false
-    }
-   ],
-   "venue": "Handbook of Operant Behavioral Economics",
-   "year": 2025,
-   "volume": "",
-   "issue": "",
-   "pages": "33–49",
-   "url": "https://doi.org/10.1016/b978-0-323-95745-8.00002-x",
-   "type": "book-chapter",
-   "tags": [
-    "Behavioral Economics",
-    "Demand"
-   ]
-  },
-  {
-   "id": "W4406022596",
-   "title": "Make time for what matters: Five life lessons from James A. Sherman",
-   "authors": [
-    {
-     "name": "Derek D. Reed",
-     "ibr": true
-    },
-    {
-     "name": "Florence D. DiGennaro Reed",
-     "ibr": false
-    }
-   ],
-   "venue": "Journal of Applied Behavior Analysis",
-   "year": 2025,
-   "volume": "58",
-   "issue": "1",
-   "pages": "4–6",
-   "url": "https://doi.org/10.1002/jaba.2937",
-   "type": "article",
-   "tags": []
-  },
-  {
    "id": "W4406233690",
    "title": "Optimizing variables for contingency management among infant caregivers using a simulated purchase task",
    "authors": [
@@ -1312,6 +1232,86 @@
    "tags": [
     "Sleep",
     "Behavioral Economics"
+   ]
+  },
+  {
+   "id": "W4406149855",
+   "title": "Evaluation of a Biomathematical Modeling Software Tool for the Prediction of Risk in Flight Schedules Compared Against Incidence of Fatigue Reports",
+   "authors": [
+    {
+     "name": "Jaime K. Devine",
+     "ibr": true
+    },
+    {
+     "name": "Jake Choynowski",
+     "ibr": true
+    },
+    {
+     "name": "Steven R. Hursh",
+     "ibr": true
+    }
+   ],
+   "venue": "Safety",
+   "year": 2025,
+   "volume": "11",
+   "issue": "1",
+   "pages": "4",
+   "url": "https://doi.org/10.3390/safety11010004",
+   "type": "article",
+   "tags": [
+    "Fatigue",
+    "Sleep"
+   ]
+  },
+  {
+   "id": "W4406022596",
+   "title": "Make time for what matters: Five life lessons from James A. Sherman",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Florence D. DiGennaro Reed",
+     "ibr": false
+    }
+   ],
+   "venue": "Journal of Applied Behavior Analysis",
+   "year": 2025,
+   "volume": "58",
+   "issue": "1",
+   "pages": "4–6",
+   "url": "https://doi.org/10.1002/jaba.2937",
+   "type": "article",
+   "tags": []
+  },
+  {
+   "id": "W4412840318",
+   "title": "Introduction to operant demand",
+   "authors": [
+    {
+     "name": "Derek D. Reed",
+     "ibr": true
+    },
+    {
+     "name": "Madison E. Graham",
+     "ibr": false
+    },
+    {
+     "name": "Samuel F. Acuff",
+     "ibr": false
+    }
+   ],
+   "venue": "Handbook of Operant Behavioral Economics",
+   "year": 2025,
+   "volume": "",
+   "issue": "",
+   "pages": "33–49",
+   "url": "https://doi.org/10.1016/b978-0-323-95745-8.00002-x",
+   "type": "book-chapter",
+   "tags": [
+    "Behavioral Economics",
+    "Demand"
    ]
   },
   {
