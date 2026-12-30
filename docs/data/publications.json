@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26",
- "count": 157,
+ "generated": "2026-12-30",
+ "count": 163,
  "tags": [
   "Fatigue",
   "Sleep",
@@ -497,15 +497,15 @@
     },
     {
      "name": "Emily Brunner",
-     "ibr": true
+     "ibr": false
     },
     {
      "name": "Chinyere Ogbonna",
-     "ibr": true
+     "ibr": false
     },
     {
      "name": "Maureen P. Boyle",
-     "ibr": true
+     "ibr": false
     }
    ],
    "venue": "Journal of Addiction Medicine",
@@ -3233,6 +3233,148 @@
    ]
   },
   {
+   "id": "W7170577436",
+   "title": "Definitions of Addiction",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "248–250",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.005.0001",
+   "type": "book-chapter",
+   "tags": [
+    "Substance Use"
+   ]
+  },
+  {
+   "id": "W7170738258",
+   "title": "Definitions of Recovery",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "251–253",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.005.0003",
+   "type": "book-chapter",
+   "tags": []
+  },
+  {
+   "id": "W7170529142",
+   "title": "Diagnostic Criteria for Opioid Use Disorder",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "254–260",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.005.0005",
+   "type": "book-chapter",
+   "tags": [
+    "Substance Use"
+   ]
+  },
+  {
+   "id": "W7170724602",
+   "title": "Examples of Pharmaceutical Opioids Available in the United States, December 2018",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.005.0004",
+   "type": "book-chapter",
+   "tags": [
+    "Substance Use"
+   ]
+  },
+  {
+   "id": "W7170461195",
+   "title": "Non-Stigmatizing Preferred Language",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.005.0002",
+   "type": "book-chapter",
+   "tags": [
+    "Substance Use"
+   ]
+  },
+  {
+   "id": "W7170809263",
+   "title": "Recovery Organizations (Listed in alphabetical order)",
+   "authors": [
+    {
+     "name": "Yngvild Olsen",
+     "ibr": true
+    },
+    {
+     "name": "Joshua M. Sharfstein",
+     "ibr": false
+    }
+   ],
+   "venue": "The Opioid Epidemic",
+   "year": 2019,
+   "volume": "",
+   "issue": "",
+   "pages": "261–262",
+   "url": "https://doi.org/10.1093/wentk/9780190916039.005.0006",
+   "type": "book-chapter",
+   "tags": [
+    "Substance Use"
+   ]
+  },
+  {
    "id": "W2966338652",
    "title": "Lessons Learned From the Opioid Epidemic",
    "authors": [
@@ -4353,7 +4495,7 @@
     },
     {
      "name": "Joshua M. Sharfstein",
-     "ibr": true
+     "ibr": false
     }
    ],
    "venue": "New England Journal of Medicine",
@@ -5261,7 +5403,7 @@
     },
     {
      "name": "Kevin B. Gregory",
-     "ibr": true
+     "ibr": false
     },
     {
      "name": "Melissa M. Mallis",
@@ -5269,15 +5411,15 @@
     },
     {
      "name": "Summer L. Brandt",
-     "ibr": true
+     "ibr": false
     },
     {
      "name": "Brian Seal",
-     "ibr": true
+     "ibr": false
     },
     {
      "name": "Debra Lerner",
-     "ibr": true
+     "ibr": false
     }
    ],
    "venue": "Journal of Occupational & Environmental Medicine",
